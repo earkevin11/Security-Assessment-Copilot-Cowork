@@ -15,8 +15,20 @@ Cowork can use Anthropic Claude models as a subprocessor for most reasoning, dra
 - https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-faq#does-cowork-connect-to-external-models-for-processing
 
 ## Are all of Anthropic models subject to Microsoft's enterprise data protection standards?
-- No. As a subprocessor, Anthropic operates with Microsoft oversight through contractual safeguards and appropriate technical and organizational measures. **Unless** models are labeled "Preview models with Data Retention," the Microsoft Product Terms and Microsoft Data Protection Addendum (DPA) apply to use of Anthropic models through Microsoft's enterprise Online Services. Such use is also covered under our Enterprise Data Protection. https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection
+- Not all. As a subprocessor, Anthropic operates with Microsoft oversight through contractual safeguards and appropriate technical and organizational measures. **Unless** models are labeled "Preview models with Data Retention," the Microsoft Product Terms and Microsoft Data Protection Addendum (DPA) apply to use of Anthropic models through Microsoft's enterprise Online Services. Such use is also covered under our Enterprise Data Protection. https://learn.microsoft.com/en-us/microsoft-365/copilot/enterprise-data-protection
 
+## What is the Enterprise Data Protection Standards from Microsoft?
+prompts and responses are protected by the same contractual terms and commitments widely trusted by our customers for their emails in Exchange and their files in SharePoint.
+
+We secure your data: We help protect your data with encryption at rest and in transit, rigorous physical security controls, and data isolation between tenants.
+
+Your data is private: We won't use your data except as you instruct. Our commitments to privacy include support for the General Data Protection Regulation (GDPR), the EU Data Boundary[3], ISO/IEC 27018, and our Data Protection Addendum.
+
+Your access controls and policies apply to Copilot: Copilot respects your identity model and permissions, inherits your sensitivity labels, applies your retention policies, supports audit of interactions, and follows your administrative settings. The specific controls and policies will vary depending on the underlying subscription plan.
+
+You're protected against AI security and copyright risks: We help safeguard against AI-focused risks such as harmful content and prompt injections. For content copyright concerns, we provide protected material detection and our Customer Copyright Commitment.
+
+Your data isn't used to train foundation models: Microsoft 365 Copilot Chat uses the user's context to create relevant responses. Microsoft 365 Copilot also uses Microsoft Graph data. Consistent with our other Copilot offers, the prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation models.
 
 ### What can Cowork access what permissions does Cowork have?
 - Cowork inherits the users permissions, so it can access only the files and emails the users can already access. If a user doesn't have access to a file or email, Cowork can't access it either. When a referenced file or email has a sensitivity label, Cowork shows that label and displays the highest sensitivity label for the session.
