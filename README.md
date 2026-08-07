@@ -2,6 +2,28 @@
 
 Goal: Conduct a thorough security assessment and identify risks of Copilot Cowork and provide recommendations to secure the solution before an Enterprise decides to implement the AI tool in their Enterprise Environment for users to use. 
 
+## What is Cowork?
+Cowork helps you carry out tasks across Microsoft 365 using natural language instructions. For example, it can send emails, schedule meetings, create documents, post in Teams, and manage files. Each action that Cowork takes is visible in the conversation. Sensitive actions require your explicit approval before they're executed.
+
+## What are Cowork's capabilities?
+Cowork can:
+
+  1. Draft and send emails, reply to messages, and forward messages with attachments through Outlook.
+  2. Create and manage calendar events and schedule meetings.
+  3. Post messages in Teams channels and chats.
+  4. Create Word documents, Excel spreadsheets, PowerPoint presentations, and PDFs.
+  5. Search across your organization for files, people, and information.
+  6. Browse and manage files in OneDrive and SharePoint.
+  7. Process data, generate reports, or automate calculations.
+  8. Prepare daily briefings and meeting intelligence summaries.
+  9. Draft stakeholder communications.
+  10. Conduct deep research across multiple sources and compile comprehensive analysis.
+  11. Generate adaptive card responses with structured layouts and data displays.
+  12. Generate images for documents, slide decks, and conversations using the ChatGPT Images 2.0 model.
+  13. Complete web tasks in the user's local Microsoft Edge browser, using sites the user is already signed in to.
+  14. Run scheduled prompts for recurring tasks (daily briefings, weekly reports).
+  15. Discover and use custom skills that you or your organization create via OneDrive.
+  16. Browse and install verified plugins from the Microsoft 365 App Store to add new skills and connectors.
 
 ## What models do Copilot Cowork use?
 Cowork can use Anthropic Claude models as a subprocessor for most reasoning, drafting, and tool-using work. It also uses ChatGPT Images 2.0 for image generation.
